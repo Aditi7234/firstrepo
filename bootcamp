@@ -1,0 +1,14 @@
+a=input("Enter character")
+
+if a =="+" and "-" and "*" and "/":
+    if a == "+":
+      print("arithmatic addition operator")
+
+elif a == "-":
+          print("arithmatic subtraction operator")
+
+elif a == "*":
+             print("arithmatic multiplication operator")
+
+else :
+                print("arithmatic division operator")
